@@ -1,0 +1,2 @@
+D:\Dungeon RPG\obj\Debug\Assembly-CSharp.csproj.AssemblyReference.cache
+D:\Dungeon RPG\obj\Debug\Assembly-CSharp.csproj.CoreCompileInputs.cache
